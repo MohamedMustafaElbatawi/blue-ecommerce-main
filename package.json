@@ -1,13 +1,12 @@
 {
   "name": "ecommerce",
-  "homepage": "https://MohamedMustafaElbatawi.github.io/ecommerce-react/",
+  "homepage": "https://MohamedMustafaElbatawi.github.io/blue-ecommerce-main/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
